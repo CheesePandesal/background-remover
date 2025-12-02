@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* If you are using standard Tailwind 3, keep the directives:
+  @tailwind base;
+  @tailwind components;
+  @tailwind utilities;
+*/
+
+body {
+  /* A subtle dot pattern for that "Drafting Table" feel */
+  background-image: radial-gradient(#000 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-color: #FFF4E0; /* Cream background */
+}
+
+/* Ensure borders are crisp */
+* {
+  box-sizing: border-box;
+}
